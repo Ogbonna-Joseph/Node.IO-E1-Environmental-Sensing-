@@ -1,0 +1,26 @@
+Reference,Qty,Value,Footprint,MANUFACTURER,Mouser Part Number,Description
+"C1,C5,C10",3,1uF,Capacitor_SMD:C_0603_1608Metric,YAGEO,CC0603KRX5R8BB105,"Unpolarized capacitor, small symbol"
+"C2,C3",2,4.7uF,Capacitor_SMD:C_0603_1608Metric,,,"Unpolarized capacitor, small symbol"
+"C4,C6,C7,C8,C11,C12,C13,C14,C15",9,0.1uF,Capacitor_SMD:C_0603_1608Metric,YAGEO,CC0603ZRY5V8BB104,"Unpolarized capacitor, small symbol"
+C9,1,10uF,Capacitor_SMD:C_0603_1608Metric,,,"Unpolarized capacitor, small symbol"
+"D1,D2,D3",3,ESD9B5.0ST5G,Diode_SMD:D_SOD-923,,,"ESD protection diode, 5.0Vrwm, SOD-923"
+D4,1,1N5819HW-7,Diode_SMD:D_SOD-123,,,"Diode, small symbol"
+D5,1,Power LED,LED_SMD:LED_0603_1608Metric,,,"Light emitting diode, small symbol"
+IC1,1,BMI323,BMI323:XDCR_BMI270,,262-BMI323,3.0 SHUTTLE BOARD DEV KIT BMI323
+J2,1,Input Power,Connector_JST:JST_EH_S2B-EH_1x02_P2.50mm_Horizontal,,,"Generic connector, single row, 01x02, script generated"
+J3,1,MEM2085-00-115-00-A_REV0.2,MEM2085-00-115-00-A_REV0.2 (2):GCT_MEM2085-00-115-00-A_REV0.2,Global Connector Technology,,MicroSD Push pull Memory Card Connector
+J4,1,Conn_01x04_Pin,Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical,,,"Generic connector, single row, 01x04, script generated"
+J5,1,Conn_01x02_Pin,Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical,,,"Generic connector, single row, 01x02, script generated"
+J6,1,UJ20-C-H-G-SMT-1A-P16-TR,UJ20-C-H-G-SMT-1A-P16-TR:SAMESKY_UJ20-C-H-G-SMT-1A-P16-TR,Same Sky,UJ20-C-H-G-SMT-1A-P16-TR,"USB-C (USB TYPE-C) USB 2.0 Receptacle Connector 24 (16+8 Dummy) Position Surface Mount, Right Angle; Through Hole"
+"Q1,Q2",2,NPN,Package_TO_SOT_SMD:SOT-23,,,"Bipolar transistor symbol for simulation only, substrate tied to the emitter"
+R1,1,22.1K,Resistor_SMD:R_0603_1608Metric,,,"Resistor, small symbol"
+R2,1,47.5K,Resistor_SMD:R_0603_1608Metric,,,"Resistor, small symbol"
+R3,1,1K,Resistor_SMD:R_0603_1608Metric,,,"Resistor, small symbol"
+"R4,R5,R12",3,0R,Resistor_SMD:R_0603_1608Metric,,,"Resistor, small symbol"
+"R6,R7,R8,R9",4,10K,Resistor_SMD:R_0603_1608Metric,Bourns,CRT0603ADY-1002ELF,"Resistor, small symbol"
+"R10,R11",2,4.7K,Resistor_SMD:R_0603_1608Metric,,,"Resistor, small symbol"
+"S1,S2",2,1571563-2,1571563-2:SW_1571563-2,TE,,Alcoswitch • Tactile Switches • Actuator Style: Round • Contact Configuration: SPST • Contact Rating: 50mA • Operating Function: Off [On] • Termination Type: Printed Circuit
+U1,1,LDL1117S33R,LDL1117S33R:SOT230P700X180-4N,STMicroelectronics,,Linear Voltage Regulator IC Positive Fixed 1 Output  1.2A SOT-223
+U2,1,CP2102N-Axx-xQFN28,Package_DFN_QFN:QFN-28-1EP_5x5mm_P0.5mm_EP3.35x3.35mm,Silicon Labs,CP2102N-A02-GQFN28,"USB to UART master bridge, QFN-28"
+U3,1,ESP32-C3-MINI-1-N4,ESP32-C3-MINI-1-N4 (3):XCVR_ESP32-C3-MINI-1-N4,Espressif Systems,ESP32-C3-MINI-1-N4x,"Bluetooth, WiFi 802.11b/g/n, Bluetooth v5.0 Transceiver Module 2.412GHz ~ 2.484GHz PCB Trace Surface Mount"
+U4,1,BME688,BME688:IC_BME688,BOSCH Sensoortec,BME688,"Gas sensor measuring relative humidity, barometric pressure, ambient temperature and gas (VOC)"
